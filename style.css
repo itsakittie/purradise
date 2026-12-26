@@ -1,0 +1,6 @@
+body { margin: 0; background: #fff7ee; color: #3b2a20; font: 18px/1.6 ui-rounded, "SF Pro Rounded", system-ui, sans-serif; }
+main { max-width: 40rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+h1 { line-height: 1.2; }
+h2 { margin-top: 2rem; font-size: 1.25rem; }
+a { color: #9a4a0c; }
+@media (prefers-color-scheme: dark) { body { background: #241a15; color: #f7e9dc; } a { color: #ffb878; } }
